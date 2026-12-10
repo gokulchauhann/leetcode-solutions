@@ -4,7 +4,7 @@
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-August%202026-orange)
 
-My LeetCode solutions and problem-solving journey — organized by problem, difficulty, and topic. Constantly practicing DSA and improving my coding skills, one problem at a time.
+My LeetCode solutions and problem-solving journey — organized by problem, difficulty, and topic. practicing DSA and improving my coding skills, one problem at a time.
 
 🔗 **LeetCode Profile:** [leetcode.com/gokulchauhann](https://leetcode.com/gokulchauhann) <!-- update with your actual profile link -->
 
